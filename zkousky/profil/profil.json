@@ -1,0 +1,106 @@
+{
+  "ic": "00000001",
+  "drive": {
+    "nazev": "Ukázková",
+    "soubor": "Ukazkova",
+    "vychozi": "87ff7fb9534f020c1365aa56d7d2be61414d4700a57998bdc4bbf60b957b7b49",
+    "web": "https://www.obec-ukazkova.example"
+  },
+  "appId": "cz.obec-ukazkova.pomocnik",
+  "uid": "ukazkova-agenda",
+  "znacka": "ukazkova",
+  "obec": {
+    "nazevLokal": "Ukázkové",
+    "kraj": "Středočeský kraj",
+    "okres": "Vzorkov",
+    "orp": "Vzorkov"
+  },
+  "udalosti": [
+    {
+      "id": "urad",
+      "typ": "urad",
+      "nazev": "Úřední hodiny",
+      "datum": "2026-11-02",
+      "cas": "18:00",
+      "casDo": "20:00",
+      "opakovani": "tyden",
+      "do": "",
+      "popis": "Obecní úřad, Ukázková č.p. 15"
+    }
+  ],
+  "poplatky": {
+    "odpady": 600,
+    "psi": [
+      70,
+      100
+    ],
+    "ozvOdpady": "2/2021",
+    "ozvPsi": "3/2019",
+    "clOsvobozeni": "čl. 7",
+    "clOhlaseni": "čl. 4 a čl. 7 odst. 2"
+  },
+  "platebniPortal": {
+    "nazev": "Platební portál kraje",
+    "adresa": "https://platby.example/obec/ukazkova",
+    "pokyny": "Zaplatíte bez registrace kartou, převodem nebo QR kódem. Zadejte jméno a datum narození poplatníka (držitele psa) a číslo popisné nebo evidenční. Údaje pro převod z portálu neměňte."
+  },
+  "webKategorie": [
+    {
+      "value": "1",
+      "label": "Vyhlášky"
+    },
+    {
+      "value": "2",
+      "label": "Usnesení"
+    },
+    {
+      "value": "3",
+      "label": "Ostatní dokumenty"
+    },
+    {
+      "value": "4",
+      "label": "Rozpočet a další dokumenty dle zákona č. 23/2017 Sb., o pravidlech rozpočtové odpovědnosti"
+    },
+    {
+      "value": "5",
+      "label": "Sdružení obcí mikroregionu."
+    },
+    {
+      "value": "6",
+      "label": "Svazek obcí pro dopravní obslužnost."
+    }
+  ],
+  "trideni": [
+    [
+      "vyhlášky o stanovení",
+      "vyhlášky č. 1/2021, o stanovení"
+    ],
+    [
+      "Sběrné nádoby na tříděný odpad jsou umístěny na stanovištích určených obcí.",
+      "Sběrné nádoby na papír, plasty, sklo, kovy a jedlé oleje a tuky jsou umístěny **vedle kulturního domu**. Kontejner na biologický odpad je umístěn **vedle hasičské zbrojnice**."
+    ],
+    [
+      "Kovy – šedá nádoba nebo nádoba s nápisem KOVY",
+      "Kovy – popelnice se šedou samolepkou a nápisem KOVY"
+    ],
+    [
+      "Jedlé oleje a tuky – nádoba s nápisem TUKY, OLEJE",
+      "Jedlé oleje a tuky – popelnice se zelenou samolepkou a nápisem TUKY, OLEJE"
+    ],
+    [
+      "Svoz probíhá na předem",
+      "Svoz probíhá nejméně dvakrát ročně na předem"
+    ],
+    [
+      "oznamuje na úřední desce",
+      "oznamuje letákem do domácností, na úřední desce"
+    ],
+    [
+      "se sváží na předem",
+      "se sváží jednou ročně na předem"
+    ]
+  ],
+  "programy": [
+    "fov"
+  ]
+}

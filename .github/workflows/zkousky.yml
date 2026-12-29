@@ -1,0 +1,36 @@
+# Automaticke zkousky (popis v zkousky/README.md). Bezi nad vymyslenymi daty, nikam nic neodesilaji a nic nevydavaji.
+name: Zkoušky
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: zkousky-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  zkousky:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+      TZ: Europe/Prague
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Programy pro převod dokumentů a okno aplikace
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libreoffice-writer libreoffice-calc poppler-utils xvfb
+      - name: Knihovny aplikace
+        run: npm ci
+      - name: Známé chyby v knihovnách aplikace
+        run: npm audit --omit=dev --audit-level=high
+      - name: Playwright
+        run: npm install --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Zkoušky
+        run: npm run zkousky

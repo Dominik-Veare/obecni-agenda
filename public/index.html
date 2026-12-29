@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obecní agenda</title>
+  <link rel="icon" href="znak.png">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('tema') === 'tmave' ? 'dark' : 'light'; document.documentElement.dataset.barvy = localStorage.getItem('barvy') || 'malina'; } catch (e) {}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="side">
+    <div class="znak">
+      <img src="znak.png" alt="Znak obce">
+      <div><b id="obec-nazev">Obec</b><span>obecní agenda</span></div>
+    </div>
+    <nav id="nav"></nav>
+    <div id="vyvoj" hidden><b>VÝVOJ</b>zkušební data, ne ostrá</div>
+    <div class="side-foot"><button id="zamknout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Zamknout</button><button id="tema" type="button"></button><span id="stav-disku"></span><span id="verze"></span></div>
+  </aside>
+  <div id="content">
+    <div class="drag lista">
+      <div id="hledani"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><input type="search" id="hledat" placeholder="Hledat nebo spustit akci (Ctrl+K)" aria-label="Hledat v celé aplikaci" autocomplete="off" spellcheck="false"></div>
+      <span id="stav-ulozeni" role="status"></span>
+      <div class="nove-obal"><button id="nove" class="btn primary" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nove-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Nové</button>
+        <div id="nove-menu" class="menu" hidden></div></div>
+    </div>
+    <div id="neulozeno" role="alert" hidden></div>
+    <div id="oznameni" hidden></div>
+    <div id="scroll"><main id="app"></main></div>
+  </div>
+  <div id="pin-zamek" hidden></div>
+  <script src="profil.js"></script>
+  <script src="app.js"></script>
+  <script src="obec.js"></script>
+  <script src="navody.js"></script>
+  <script src="kalendar.js"></script>
+  <script src="kalendar-export.js"></script>
+  <script src="kalendar-google.js"></script>
+  <script src="qr.js"></script>
+  <script src="poplatky.js"></script>
+  <script src="poplatky-roky.js"></script>
+  <script src="poplatky-vyhlaska.js"></script>
+  <script src="poplatky-import.js"></script>
+  <script src="poplatky-platby.js"></script>
+  <script src="posta.js"></script>
+  <script src="posta-email.js"></script>
+  <script src="posta-datovka.js"></script>
+  <script src="posta-ctecka.js"></script>
+  <script src="posta-zpravy.js"></script>
+  <script src="posta-uhrady.js"></script>
+  <script src="posta-vyprava.js"></script>
+  <script src="posta-plan.js"></script>
+  <script src="posta-lhuty.js"></script>
+  <script src="posta-zarazeni.js"></script>
+  <script src="projekty-sablony.js"></script>
+  <script src="projekty-volby.js"></script>
+  <script src="projekty.js"></script>
+  <script src="deska.js"></script>
+  <script src="deska-web.js"></script>
+  <script src="smlouvy.js"></script>
+  <script src="rozpocet.js"></script>
+  <script src="zalohy.js"></script>
+  <script src="sdileni.js"></script>
+  <script src="ai.js"></script><script src="ai-kontrola.js"></script>
+  <script src="scenar.js"></script>
+  <script src="zasedani-detail.js"></script><script src="zasedani-program.js"></script>
+  <script src="zasedani-rozeslani.js"></script>
+  <script src="zasedani-web.js"></script>
+  <script src="zasedani-sms.js"></script>
+  <script src="hledani.js"></script>
+  <script src="posta-pisemnosti.js"></script>
+  <script src="posta-skeny.js"></script>
+  <script src="posta-tisk.js"></script>
+  <script src="spisy-uzaverka.js"></script>
+  <script src="spisy-sanony.js"></script>
+  <script src="spisy-texty.js"></script>
+  <script src="spisy-skeny.js"></script>
+  <script src="posta-odeslat.js"></script>
+  <script src="posta-nastroje.js"></script>
+  <script src="odmeny.js"></script>
+  <script src="slavnostni.js"></script>
+  <script src="ukony.js"></script>
+  <script src="sablony-dokumentu.js"></script>
+  <script src="nastaveni.js"></script>
+  <script src="prehled.js"></script>
+  <script src="lista.js"></script>
+</body>
+</html>

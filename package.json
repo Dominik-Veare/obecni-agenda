@@ -1,0 +1,29 @@
+{
+  "name": "obecni-agenda",
+  "productName": "Obecní agenda",
+  "description": "Agenda malé obce: zasedání, spisy, pošta, poplatky, úřední deska",
+  "author": "Obecní agenda",
+  "version": "1.22.0",
+  "license": "MIT",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "instalator": "electron-builder --win nsis --config electron-builder.config.js",
+    "zkousky": "node zkousky/vse.js"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "@tesseract.js-data/ces": "^1.0.0",
+    "fast-xml-parser": "^5.12.2",
+    "imapflow": "^2.15.2",
+    "mailparser": "^3.15.12",
+    "nodemailer": "^10.6.11",
+    "pdf-lib": "^1.17.1",
+    "tesseract.js": "^7.0.0",
+    "unpdf": "^3.1.0"
+  }
+}

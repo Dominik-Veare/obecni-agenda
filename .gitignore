@@ -1,0 +1,28 @@
+# Knihovny se stahuji prikazem npm install
+node_modules/
+
+# Data aplikace: osobni udaje obcanu, uredni posta, prilohy, hesla. Nikdy nepatri do uloziste kodu.
+data/
+
+# Veci vazane na konkretni pocitac
+*.lnk
+.claude/
+
+# Mistni pravidla pro AI asistenty
+CLAUDE.md
+GEMINI.md
+
+*.log
+
+# Docasne soubory synchronizace Google Disku
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# Odlozena kopie dat z doby pred oddelenim ostre aplikace
+data.puvodni*/
+
+# Mistni profil obce (profil.js)
+mistni/
+
+# Sestavene instalacni soubory
+dist/

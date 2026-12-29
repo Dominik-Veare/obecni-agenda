@@ -1,0 +1,32 @@
+{
+  "obec": {
+    "nazev": "Ukázková",
+    "adresa": "Ukázková č.p. 15, 123 45 Vzorec",
+    "ic": "00000001",
+    "ds": "vzorek1",
+    "email": "urad@obec-ukazkova.example",
+    "telefon": "313 111 222",
+    "web": "www.obec-ukazkova.example",
+    "mistoZasedani": "Obecní úřad Ukázková, č.p. 15"
+  },
+  "zastupitele": [
+    { "id": "doubicek", "jmeno": "Jakub Doubíček", "funkce": "starosta" },
+    { "id": "bulc", "jmeno": "Mgr. Filip Bulč", "funkce": "místostarosta" },
+    { "id": "kamenova", "jmeno": "Ing. Justýna Kamenová", "funkce": "člen zastupitelstva" },
+    { "id": "polednova", "jmeno": "Irena Polednová", "funkce": "člen zastupitelstva" },
+    { "id": "cap", "jmeno": "Vladislav Čáp", "funkce": "člen zastupitelstva" },
+    { "id": "ruzkova", "jmeno": "Ema Růžková", "funkce": "člen zastupitelstva" },
+    { "id": "kolb", "jmeno": "Jan Kolb", "funkce": "člen zastupitelstva" }
+  ],
+  "zasedani": [],
+  "terminy": [
+    { "id": "t1", "nazev": "Vyvěsit návrh rozpočtu na rok 2027", "datum": "2026-12-01", "popis": "Návrh musí být na úřední desce a webu nejméně 15 dní před projednáním v zastupitelstvu (zákon č. 250/2000 Sb., § 11).", "hotovo": false },
+    { "id": "t2", "nazev": "Plán inventur a jmenování inventarizační komise", "datum": "2026-12-10", "popis": "Inventarizace majetku a závazků k 31. 12. (vyhláška č. 270/2010 Sb.).", "hotovo": false },
+    { "id": "t3", "nazev": "Zkontrolovat vyhlášky o místních poplatcích na rok 2027", "datum": "2026-12-10", "popis": "OZV o poplatku za odpady a ze psů. Změna sazby musí být účinná od 1. 1., vyhlašuje se ve Sbírce právních předpisů územních samosprávných celků.", "hotovo": false },
+    { "id": "t4", "nazev": "Schválit rozpočet na rok 2027 nebo rozpočtové provizorium", "datum": "2026-12-31", "popis": "Bez schváleného rozpočtu hospodaří obec od 1. 1. podle pravidel rozpočtového provizoria, která musí schválit zastupitelstvo.", "hotovo": false },
+    { "id": "t5", "nazev": "Inventarizační zpráva za rok 2026", "datum": "2027-01-31", "popis": "Vyhodnocení inventur, podklad pro účetní závěrku.", "hotovo": false },
+    { "id": "t6", "nazev": "Výroční zpráva o poskytování informací za rok 2026", "datum": "2027-03-01", "popis": "Zveřejnit do 1. března (zákon č. 106/1999 Sb., § 18).", "hotovo": false },
+    { "id": "t7", "nazev": "Požádat o přezkoumání hospodaření za rok 2027", "datum": "2027-06-30", "popis": "Do 30. 6. požádat krajský úřad nebo oznámit, že přezkum provede auditor (zákon č. 420/2004 Sb., § 4).", "hotovo": false },
+    { "id": "t8", "nazev": "Schválit závěrečný účet a účetní závěrku za rok 2026", "datum": "2027-06-30", "popis": "Návrh závěrečného účtu vyvěsit nejméně 15 dní před projednáním, projednat do 30. 6.", "hotovo": false }
+  ]
+}

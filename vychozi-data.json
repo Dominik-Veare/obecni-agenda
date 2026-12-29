@@ -1,0 +1,23 @@
+{
+  "verze": 3,
+  "predvyplnitTerminy": true,
+  "obec": {
+    "druh": "Obec",
+    "nazev": "",
+    "nazevLokal": "",
+    "adresa": "",
+    "ic": "",
+    "ds": "",
+    "email": "",
+    "telefon": "",
+    "web": "",
+    "mistoZasedani": "",
+    "kraj": "",
+    "okres": "",
+    "orp": "",
+    "barvy": "modra"
+  },
+  "zastupitele": [],
+  "zasedani": [],
+  "terminy": []
+}
