@@ -1,6 +1,6 @@
 # Změny po verzích
 
-## Zatím nevydáno
+## 1.23.0 – 29. 12. 2026
 
 Poplatky podle vyhlášky každé obce (Poplatky → Sazby a účet)
 

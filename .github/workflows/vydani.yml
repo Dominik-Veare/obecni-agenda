@@ -1,0 +1,35 @@
+# Vydani: po nahrani znacky vX.Y.Z sestavi obecny instalator (bez mistniho profilu) a zverejni ho v Releases.
+# Znacku nahravej, az kdyz zkousky na main projdou.
+name: Vydání
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write
+jobs:
+  instalator:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Značka odpovídá verzi a není tu místní profil
+        run: |
+          test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+          test ! -e mistni
+      - name: Knihovny aplikace
+        run: npm ci
+      - name: Instalátor
+        run: npm run instalator -- --publish never
+      - name: Popis vydání
+        run: node .github/popis-vydani.js > popis.md
+      - name: Zveřejnění
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/Obecni-agenda-instalace-*.exe --verify-tag --title "Obecní agenda ${GITHUB_REF_NAME#v}" --notes-file popis.md

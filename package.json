@@ -3,7 +3,7 @@
   "productName": "Obecní agenda",
   "description": "Agenda malé obce: zasedání, spisy, pošta, poplatky, úřední deska",
   "author": "Obecní agenda",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "license": "MIT",
   "private": true,
   "main": "main.js",

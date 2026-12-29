@@ -29,9 +29,15 @@ Název, znak, barvy, kraj a další údaje obce se nastavují v aplikaci. Nová 
 - **AI asistent je nepovinný.** Používá Google Gemini s vaším vlastním klíčem a před odesláním vypíše, co odejde.
 - **Hesla** ukládá zašifrovaná přes systém Windows a na jiný počítač se nepřenášejí.
 
-## Spuštění
+## Instalace
 
-Aplikace je určená pro Windows. Hotový instalátor tu zatím není, spouští se ze zdrojového kódu. Potřebujete [Node.js](https://nodejs.org/) 22 nebo novější a pro export do Wordu [LibreOffice](https://www.libreoffice.org/).
+Aplikace je určená pro Windows. [Stáhněte instalátor nejnovější verze](https://github.com/Dominik-Veare/obecni-agenda/releases/latest) (soubor `Obecni-agenda-instalace-….exe`) a spusťte ho. Není podepsaný certifikátem, Windows proto zobrazí varování: pokračujte přes **Další informace** a **Přesto spustit**. Pro export do Wordu je potřeba [LibreOffice](https://www.libreoffice.org/).
+
+Novou verzi nainstalujete stejně, data zůstanou zachovaná.
+
+## Spuštění ze zdrojového kódu
+
+Potřebujete [Node.js](https://nodejs.org/) 22 nebo novější a pro export do Wordu [LibreOffice](https://www.libreoffice.org/).
 
 ```bash
 git clone https://github.com/Dominik-Veare/obecni-agenda.git
@@ -42,7 +48,7 @@ npm start
 
 Když po instalaci chybí `node_modules/electron/dist`, spusťte `node node_modules/electron/install.js`.
 
-Vlastní instalátor pro Windows sestaví `npm run instalator` do složky `dist/`. Není podepsaný certifikátem, Windows proto při instalaci zobrazí varování.
+Vlastní instalátor pro Windows sestaví `npm run instalator` do složky `dist/`.
 
 ## Vyzkoušení na smyšlených datech
 
